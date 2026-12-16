@@ -57,7 +57,7 @@ public class CameraView:UIViewController,UIImagePickerControllerDelegate,UINavig
     
     public func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey : Any]) {
         picker.dismiss(animated: true)
-        let newImage = info[UIImagePickerController.InfoKey(rawValue: UIImagePickerController.InfoKey.originalImage.rawValue) ?? <#default value#>] as! UIImage
+        guard let newImage = info[.originalImage] as? UIImage else { return }
         imageView.image = newImage
         PlaygroundPage.current.setLiveView(ProgressResults())
         screenType = false
