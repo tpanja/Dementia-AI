@@ -78,6 +78,10 @@ Dementia-AI.playground/
 - NHATS public clock drawing image dataset
 - Shulman, K. I., Shedletsky, R. & Silver, I. L. "The challenge of time: clock-drawing and cognitive function in the elderly." *International Journal of Geriatric Psychiatry* 1, 135–140 (1986).
 
+## License
+
+The [MIT License](LICENSE) covers the source code only, not the NHATS data, images or trained model.
+
 ## Author
 
 **Tanay Panja** · [tpanja.github.io](https://tpanja.github.io) · [GitHub](https://github.com/tpanja)
